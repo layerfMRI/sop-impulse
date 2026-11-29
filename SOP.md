@@ -117,7 +117,7 @@ If the sensation is noticeable but not painful, the scan will continue.
 1. Check in with the participant from time to time during the sessions to make sure that they are fine.
 2. If the participant reports **painful or intolerable** stimulation, stop the scan.
 3. Ask the participant how they want to proceed: continue with reduced stimulation, take a break, or end the session. Respect their decision.
-4. To reduce stimulation, one can use a protocol variant with lower PNS. For example, a longer gradient rise time, or a different readout orientation. Not that these edits can affect the restricted frequencies (section 7 below).
+4. To reduce stimulation, one can use a protocol variant with lower PNS. For example, a longer gradient rise time, or a different readout orientation. Note that these edits can affect the restricted frequencies (section 7 below).
 5. To reduce stimulation it helps to move the head (with the RF coil) approx. 1-3 cm towards the foot direction. This comes at the cost of worse gradient nonlinearities.
 6. To reduce stimulation, it can help to adjust the head position and rotate the head to have the chin closer to the chest. This comes at the cost that the participant cannot see the mirror as comfortably.
 
@@ -206,11 +206,11 @@ The EPI echo spacing can change when you change any of the following parameters 
 
 If you can spare 1-2 minutes during your session, please collect a B1 map and a B0 map.
 
-In Martinos Core » MGH » Templates » field maps. This will help the 7T community characterize the B1 and B0 inhomogeneity of the scanner. If we succeed in building a library of these maps, future shim tools will be able to be installed on the scanner.
+The field-map protocols are in Martinos Core » MGH » Templates » field maps. This will help the 7T community characterize the B1 and B0 inhomogeneity of the scanner. If we succeed in building a library of these maps, future shim tools will be able to be installed on the scanner.
 
 ## 9. End of session
 
-1. **Inspect the bore and scanner area** after scanning. Look for epoxy residue, unusual odors, or other signs of abnormal operation. Report anything unusual (see Section 9).
+1. **Inspect the bore and scanner area** after scanning. Look for epoxy residue, unusual odors, or other signs of abnormal operation. Report anything unusual (see Section 10).
 2. **Unplug the coil** at the end of the session. This avoids unnecessary heating of the coil while the scanner is not used.
 3. Leave the scanner room ready for the next user, following the standard procedure.
 
