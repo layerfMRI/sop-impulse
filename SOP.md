@@ -7,7 +7,7 @@
 | **Scanner** | Siemens MAGNETOM Terra.X 7T with Impulse gradient system (Bay 3) |
 | **Scanner software** | Numaris/X, NX2504 (build 20250723.2) (relevant for IDEA installation) |
 | **Authors** | Alessandra Pizzuti, Laurentius (Renzo) Huber |
-| **Contacts** | Wei-Ching (Tina) Lo (WLO0@mgh.harvard.edu); Laurentius (Renzo) Huber (lhuber2@mgh.harvard.edu) |
+| **Contacts** | Wei-Ching (Tina) Lo (WLO0@mgh.harvard.edu); Laurentius (Renzo) Huber (lhuber2@mgh.harvard.edu); Alessandra Pizzuti (apizzuti@mgh.harvard.edu) |
 | **Applies to** | All scanner operators on Bay 3 |
 
 ---
@@ -31,7 +31,7 @@ This SOP describes the additional procedures that apply when you operate the MAG
 | Role | Person | Contact |
 |---|---|---|
 | Impulse training and scanner access approval | Wei-Ching (Tina) Lo | WLO0@mgh.harvard.edu |
-| SOP contact | Laurentius (Renzo) Huber | lhuber2@mgh.harvard.edu |
+| SOP contact | Laurentius (Renzo) Huber<br>Alessandra Pizzuti | lhuber2@mgh.harvard.edu<br>apizzuti@mgh.harvard.edu |
 | Safe Martinos protocols (approved protocol database) | Daniel (Danny) Park | dpark12@mgh.harvard.edu |
 | Questions on safe Pulseq sequences | Berkin Bilgic | BBILGIC@mgh.harvard.edu |
 | Charge technologist (urgent issues, emergencies) | On-duty charge tech | **617-726-6170** |

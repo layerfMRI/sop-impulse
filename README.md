@@ -17,6 +17,7 @@ All scanner operators in Bay 3 must follow this SOP. It adds to the standard pro
 
 - Wei-Ching (Tina) Lo, WLO0@mgh.harvard.edu (Impulse training and scanner access approval)
 - Laurentius (Renzo) Huber, lhuber2@mgh.harvard.edu (SOP contact)
+- Alessandra Pizzuti, apizzuti@mgh.harvard.edu (SOP contact)
 
 ## Suggesting changes
 
