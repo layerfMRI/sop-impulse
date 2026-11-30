@@ -211,8 +211,8 @@ The EPI echo spacing can change when you change any of the following parameters 
 
 **Background on the resonance spectrum.** Measured spectra of the Impulse gradient system are in the GitHub repository of this SOP, in [`assets/spectra/`](https://github.com/layerfMRI/sop-impulse/tree/main/assets/spectra):
 
-- Gradient frequency response on the X, Y and Z axes, measured with chirp waveforms and a Skope field camera (Doug Kelly, 2026).
-- Simulated vibration amplitude of the gradient coil and measured EPI ghosting as a function of the echo spacing, from S. C. Priese, *Vibrationsverhalten hochleistungsfähiger Gradientensysteme in der Ultrahochfeld-MRT mit Auswirkungen auf die Bildqualität* (Vibration behavior of high-performance gradient systems in ultra-high-field MRI and its effect on image quality), Master's thesis, Department of Biomedical Magnetic Resonance, Institute of Physics, Otto von Guericke University Magdeburg, 2025.
+- Gradient frequency response on the X, Y and Z axes of the Impulse system at Stanford, measured with chirp waveforms and a dynamic field camera (Skope), from D. A. C. Kelley, Measuring the vibrational response of a high performance gradient coil, *Magnetic Resonance Imaging* 134 (2026) 110766, https://doi.org/10.1016/j.mri.2026.110766.
+- Vibration of the Impulse gradient coil in Magdeburg (measured with accelerometers), shown as simulated displacement and measured EPI ghosting as a function of the echo spacing, from S. C. Priese, *Vibrationsverhalten hochleistungsfähiger Gradientensysteme in der Ultrahochfeld-MRT mit Auswirkungen auf die Bildqualität* (Vibration behavior of high-performance gradient systems in ultra-high-field MRI and its effect on image quality), Master's thesis, Department of Biomedical Magnetic Resonance, Institute of Physics, Otto von Guericke University Magdeburg, 2025.
 
 ## 8. B1 and B0 map
 
