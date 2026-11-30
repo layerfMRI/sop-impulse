@@ -139,6 +139,10 @@ Check that the spacer between the coil and the cable connectors is in the correc
 |---|---|
 | *Figure 4a. **Correct.** The spacer is in place and the cables pass through without being squeezed.* | *Figure 4b. **Incorrect, do not proceed.** The spacer is not positioned correctly. The coil is not in the isocenter and gradient nonlinearities might not be ideal.* |
 
+### 6.3 Transmit coil position
+
+Slide the transmit coil **all the way down**. The transmit coil only works correctly in this position.
+
 ## 7. Protocol setup
 
 The Impulse gradient system has **mechanical resonances at specific frequencies**. If the gradients are driven strongly at these frequencies, the hardware can be damaged. **Neither product sequences nor custom sequences have built-in limits for these frequencies, and the scanner does not check for them.** The operator is responsible for compliance.
@@ -161,6 +165,7 @@ Before scanning a custom or modified protocol, you must review it for compliance
 
 1. **Check the echo spacing and bandwidth.** When you set the echo spacing and bandwidth, check them with the Impulse simulator tool (https://highfield.massgeneralbrigham.org/Impulse/, available on the computer at the console, Figure 6) and with the list of restricted frequencies (Table 1, also posted on the wall at the console).
 2. **Avoid all restricted frequencies on all gradient axes whenever feasible.** If a protocol has to fall within a restricted frequency range, the gradient amplitude on each axis must stay **below the limit listed in Table 1** for that axis.
+3. **Stay alert for an unexpectedly loud scanner.** When you run a new or modified protocol, listen to the scanner. Unusually loud or surprising noise can mean that the protocol drives a resonance, or that the scanner is damaged. If you notice surprising noise, stop the scan and report it (see Section 10).
 
 ![Figure 6](assets/figures/fig6_simulator_console.jpg)
 
@@ -243,6 +248,12 @@ then do the following:
 2. **Make sure the participant is safe.** Take the participant out of the scanner if needed, following the standard procedure.
 3. **Tell the charge technologist** in person, or call **617-726-6170**.
 4. **Report** the incident to mri-time by email. Include the date, time, protocol, sequence, and a description of what happened.
+
+**Smoke alarm.** If the smoke alarm is triggered, the console shows a "Scanner Hardware Error, Automatic Shutdown" message (Figure 7), and the system switches to Standby within 1 minute. Take the participant out of the examination room immediately, then follow the steps above.
+
+![Figure 7](assets/figures/fig7_smoke_alarm_error.jpg)
+
+*Figure 7. Example of the error message on the console when the smoke alarm is triggered: "Scanner Hardware Error. Automatic Shutdown! Evacuate patient immediately from the examination room! To prevent further damage, the system will be switched to Standby within 1 minute! Please contact Siemens Healthineers Service immediately."*
 
 ## 11. Revision history
 
