@@ -202,6 +202,18 @@ The EPI echo spacing can change when you change any of the following parameters 
 1. Simulate your sequence and its temporal frequency spectrum on all gradient axes, and check it against Table 1.
 2. Talk to Berkin Bilgic before running a Pulseq sequence on the scanner for the first time.
 
+**Spiral readouts.** Unlike an EPI readout, a spiral readout has no single readout frequency. Its instantaneous frequency changes during the readout as the spiral winds out. A spiral can therefore pass through one or more restricted bands of Table 1, even if it starts and ends outside them. Design spirals so that they skip the restricted bands, for example by lowering the gradient amplitude whenever the instantaneous frequency would fall inside a band. Examples of safe spiral waveforms:
+
+- The SONIQS repository contains a script for fast design of spirals that avoid the restricted frequency bands: https://github.com/mriphysics/SONIQS
+- The safe spiral features are used in one of Paul Dubovan's Pulseq spiral diffusion sequences: https://github.com/PaulDubovan/FMRecon_SiemensRawData/tree/main/pulseqsequencebase
+
+**Safety buffer.** The restricted frequency ranges in Table 1 include a safety buffer around the measured resonance peaks. Even so, stay outside the ranges, or below the amplitude limits, as described in Section 7.2.
+
+**Background on the resonance spectrum.** Measured spectra of the Impulse gradient system are in the GitHub repository of this SOP, in [`assets/spectra/`](https://github.com/layerfMRI/sop-impulse/tree/main/assets/spectra):
+
+- Gradient frequency response on the X, Y and Z axes, measured with chirp waveforms and a Skope field camera (Doug Kelly, 2026).
+- Simulated vibration amplitude of the gradient coil and measured EPI ghosting as a function of the echo spacing, from S. C. Priese, *Vibrationsverhalten hochleistungsfähiger Gradientensysteme in der Ultrahochfeld-MRT mit Auswirkungen auf die Bildqualität* (Vibration behavior of high-performance gradient systems in ultra-high-field MRI and its effect on image quality), Master's thesis, Department of Biomedical Magnetic Resonance, Institute of Physics, Otto von Guericke University Magdeburg, 2025.
+
 ## 8. B1 and B0 map
 
 If you can spare 1-2 minutes during your session, please collect a B1 map and a B0 map.

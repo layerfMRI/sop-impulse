@@ -12,6 +12,7 @@ All scanner operators in Bay 3 must follow this SOP. It adds to the standard pro
 - `assets/figures/`: figures used in the SOP
   - `fig*`: figures shown in the SOP
   - `ref_*`: source material (manual excerpt on the height limit, software version screenshot, restricted-frequency poster)
+- `assets/spectra/`: measured resonance spectra of the Impulse gradient system (background for Section 7, linked from the SOP)
 
 ## Contacts
 
