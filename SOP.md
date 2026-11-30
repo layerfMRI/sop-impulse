@@ -249,7 +249,7 @@ then do the following:
 3. **Tell the charge technologist** in person, or call **617-726-6170**.
 4. **Report** the incident to mri-time by email. Include the date, time, protocol, sequence, and a description of what happened.
 
-**Smoke alarm.** If the smoke alarm is triggered, the console shows a "Scanner Hardware Error, Automatic Shutdown" message (Figure 7), and the system switches to Standby within 1 minute. Take the participant out of the examination room immediately, then follow the steps above.
+**Smoke alarm.** If the smoke alarm is triggered, the console shows a "Scanner Hardware Error, Automatic Shutdown" message (Figure 7), and the system switches to Standby within 1 minute. Move the table out of the bore within this minute and take the participant out of the examination room. If the participant is not out when the scanner shuts down, follow the standard emergency procedure and pull the table out manually. Then follow the steps above.
 
 ![Figure 7](assets/figures/fig7_smoke_alarm_error.jpg)
 
