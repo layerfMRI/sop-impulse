@@ -145,7 +145,7 @@ Slide the transmit coil **all the way down**. The transmit coil only works corre
 
 ## 7. Protocol setup
 
-The Impulse gradient system has **mechanical resonances at specific frequencies**. If the gradients are driven strongly at these frequencies, the hardware can be damaged. **Neither product sequences nor custom sequences have built-in limits for these frequencies, and the scanner does not check for them.** The operator is responsible for compliance.
+The Impulse gradient system has **mechanical resonances at specific frequencies**. If the gradients are driven strongly at these frequencies, the hardware can be damaged. **Siemens product sequences block only 5 of the 10 restricted bands (highlighted in Table 1). The other bands are not blocked, custom sequences have no built-in limits, and the scanner does not check for them.** The operator is responsible for compliance.
 
 > If you do not understand what this section means, do **not** edit protocols or add custom sequences on this scanner. Use approved protocols only, and contact Renzo, Tina, or Danny.
 
@@ -171,20 +171,31 @@ Before scanning a custom or modified protocol, you must review it for compliance
 
 *Figure 6. Bay 3 console. The Impulse simulator tool is open on the left computer. The list of restricted frequencies is posted on the wall above the console.*
 
-**Table 1. Restricted frequencies, Bay 3 (Terra.X with Impulse gradients).** Avoid these frequency ranges when the gradient amplitude on an axis is above the listed limit.
+**Table 1. Restricted frequencies, Bay 3 (Terra.X with Impulse gradients).** Avoid these frequency ranges when the gradient amplitude on an axis is above the listed limit. The 5 bands in bold are already blocked in the Siemens product sequences. The other 5 bands are not blocked, even in product sequences.
 
-| Frequency range (Hz) | Max. gradient X (mT/m) | Max. gradient Y (mT/m) | Max. gradient Z (mT/m) | Corresponding EPI echo spacing (ms) |
-|---|---|---|---|---|
-| 555–625 | 20 | 20 | 90 | 0.8000–0.9009 |
-| 1030–1100 | 20 | 20 | 90 | 0.4545–0.4854 |
-| 1200–1250 | 90 | 40 | 90 | 0.4000–0.4166 |
-| 1280–1330 | 30 | 20 | 90 | 0.3759–0.3906 |
-| 1375–1455 | 10 | 10 | 30 | 0.3436–0.3636 |
-| 1655–1725 | 20 | 20 | 90 | 0.2898–0.3021 |
-| 1730–1800 | 90 | 90 | 30 | 0.2777–0.2890 |
-| 1800–1990 | 20 | 10 | 10 | 0.2512–0.2777 |
-| 2080–2205 | 20 | 20 | 30 | 0.2267–0.2403 |
-| 2390–2490 | 20 | 20 | 90 | 0.2008–0.2092 |
+| Frequency range (Hz) | Max. gradient X (mT/m) | Max. gradient Y (mT/m) | Max. gradient Z (mT/m) | Corresponding EPI echo spacing (ms) | Blocked in Siemens product sequences |
+|---|---|---|---|---|---|
+| **555–625** | **20** | **20** | **90** | **0.8000–0.9009** | **Yes** |
+| **1030–1100** | **20** | **20** | **90** | **0.4545–0.4854** | **Yes** |
+| 1200–1250 | 90 | 40 | 90 | 0.4000–0.4166 | No |
+| 1280–1330 | 30 | 20 | 90 | 0.3759–0.3906 | No |
+| **1375–1455** | **10** | **10** | **30** | **0.3436–0.3636** | **Yes** |
+| **1655–1725** | **20** | **20** | **90** | **0.2898–0.3021** | **Yes** |
+| 1730–1800 | 90 | 90 | 30 | 0.2777–0.2890 | No |
+| **1800–1990** | **20** | **10** | **10** | **0.2512–0.2777** | **Yes** |
+| 2080–2205 | 20 | 20 | 30 | 0.2267–0.2403 | No |
+| 2390–2490 | 20 | 20 | 90 | 0.2008–0.2092 | No |
+
+**Table 2. Which physical gradient axis plays the EPI readout.** Table 1 limits the gradient amplitude per physical axis (X, Y, Z). For EPI, the readout gradient is the one that oscillates at the frequency of Table 1, so check the limit of the readout axis. The readout axis depends on the phase-encoding direction and the slab orientation. Valid for head-first supine positioning and non-oblique slabs (for oblique slabs, see Section 7.4).
+
+| Phase encoding | Slab orientation | Slice axis | Readout axis |
+|---|---|---|---|
+| A–P (y) | Axial | z (F–H) | **x (L–R)** |
+| A–P (y) | Sagittal | x (L–R) | **z (F–H)** |
+| L–R (x) | Axial | z (F–H) | **y (A–P)** |
+| L–R (x) | Coronal | y (A–P) | **z (F–H)** |
+| F–H (z) | Sagittal | x (L–R) | **y (A–P)** |
+| F–H (z) | Coronal | y (A–P) | **x (L–R)** |
 
 ### 7.3 Parameters that change the echo spacing
 
